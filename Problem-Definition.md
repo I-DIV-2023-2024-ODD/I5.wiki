@@ -11,7 +11,7 @@ Semi-automatic card sheet cutting machine.
 |6|do u want the machine to run on electericity or battery?|it must run on electericity |objective|
 |7|The machine should cut same shape or different shapes?|it must cut different shapes |function|
 |8| what is your total budget for the machine?|it can go upto 5,000 but not more then that|constraint|
-|9|And any other features do u want to us to add?|machine should have a sensor,so it can stop when it senses the hand|function|
+|9|And any other features do u want to us to add?|machine should have a sensor,so it should stop when it senses the hand|function|
 |10|what time do you expect the machine should work continuously?|it should work atleast 5-6 hour continuously|constraint|
 ## Clients Objectives:
 |Sl.No|Objective|
@@ -27,13 +27,24 @@ Design a semi-automatic card sheet cutting machine which is  portable,is user fr
 
 
 
-## Constraints:--
+## Constraints:
+|Sl.No|Constraints|
+|-----|----|
+|1|The weight of machine must be less then 2kg|
+|2|Size of the machine should be 1.5 cubic feet|
+|3|The cost of the machine shouldnot exceed more then 5,000.|
+|4| Machine should work atleast 5-6 hour continuously|
+|5|It should cut different sizes of paper|
 
 ### Problem Definition 2:
---
+Design a semi-automatic card sheet cutting machine which is  portable,is user friendly and also runs on electricity.
+The weight of machine must be less then 2kg,size of the machine should be 1.5 cubic feet.It should be able to cut different sizes of papermust cut 3  machine should continuously work for 5-6 hours. The cost of the machine shouldnot exceed more then 5,000.
 
 ## Functions:
----
-
+|Sl.No|Functions|
+|----|-----|
+|1| machine must alert  after cutting  4 papers completely.|
+|2|machine should have a sensor,so it should stop when it senses the hand|
 ### Problem Definition 3:
-----
+Design a semi-automatic card sheet cutting machine which is  portable,is user friendly and also runs on electricity.
+The weight of machine must be less then 2kg,size of the machine should be 1.5 cubic feet.It should be able to cut different sizes of papermust cut 3  machine should continuously work for 5-6 hours. The cost of the machine shouldnot exceed more then 5,000.The machin must alert  after cutting  4 papers completely.machine should have a sensor,so it should stop when it senses the hand
