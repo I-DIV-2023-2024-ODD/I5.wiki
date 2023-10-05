@@ -1,14 +1,28 @@
 # Establishing Function
  
-list of all functions
+List of functions:
 
 |Sl.No|function|
 |-----|------|
-|1|It should sense the paper|
-|2|Hold paper|
-|3|Proper cutting|
-|4|Able to hold and cut stack of paper|
-|5|After cutting paper release them|
-|6|remaining waste paper should be separated from required paper|
-|7|waste paper should be stored aside|
-|8|process completion alert|
+|1|Paper sensing|
+|2|Material Handling|
+|3|Release the paper after completion|
+|4|Waste management|
+|5|process completion alert|
+|6||
+
+## Function Tree:
+![function tree](https://github.com/I-DIV-2023-2024-ODD/I5/assets/146069138/d7187199-2373-4bbe-8110-2d1b824b3e98)
+
+
+## Establishing Means-Morphological Chart
+|Sl.no|Functions|Mean1|Mean2|Mean3|
+|-----|---------|----|----|----|
+|1.||||
+|2.||||
+|3.||||
+|4.||||
+|5.||||
+|6.||||
+
+
