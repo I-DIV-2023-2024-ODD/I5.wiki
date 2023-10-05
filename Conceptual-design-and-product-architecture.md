@@ -18,11 +18,11 @@ List of functions:
 ## Establishing Means-Morphological Chart
 |Sl.no|Functions|Mean1|Mean2|Mean3|
 |-----|---------|----|----|----|
-|1.|Paper sensing| sensor|||
-|2.|Material Handling|frame/belt|||
-|3.|Release the paper after completion|conveyor belt|||
-|4.|Waste management|tray1|||
-|5.|process completion alert|LED lights|||
-|6.|paper collector|tray2||
+|1.|Paper sensing| capactive sensor| IR senor | position sensor |
+|2.|Material Handling|frame/belt|roller||
+|3.|Release the paper after completion|conveyor belt|roller conveyor||
+|4.|Waste management|tray1|Liners Bags:||
+|5.|process completion alert|LED lights|speaker|buzzers|
+|6.|paper collector|tray2|box|
 
 
