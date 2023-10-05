@@ -9,7 +9,7 @@ List of functions:
 |3|Release the paper after completion|
 |4|Waste management|
 |5|process completion alert|
-|6||
+|6|paper collector|
 
 ## Function Tree:
 ![function tree](https://github.com/I-DIV-2023-2024-ODD/I5/assets/146069138/d7187199-2373-4bbe-8110-2d1b824b3e98)
@@ -18,11 +18,11 @@ List of functions:
 ## Establishing Means-Morphological Chart
 |Sl.no|Functions|Mean1|Mean2|Mean3|
 |-----|---------|----|----|----|
-|1.||||
-|2.||||
-|3.||||
-|4.||||
-|5.||||
-|6.||||
+|1.|Paper sensing|||
+|2.|Material Handling|||
+|3.|Release the paper after completion|||
+|4.|Waste management|||
+|5.|process completion alert|||
+|6.|paper collector|||
 
 
