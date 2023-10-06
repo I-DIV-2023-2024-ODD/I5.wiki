@@ -19,7 +19,7 @@ List of functions:
 |Sl.no|Functions|Mean1|Mean2|Mean3|
 |-----|---------|----|----|----|
 |1.|Paper sensing| capactive sensor| IR senor | position sensor |
-|2.|Material Handling|frame/belt|roller||
+|2.|Material Handling|frame/belt|clamps||
 |3.|Release the paper after completion|conveyor belt|roller conveyor||
 |4.|Waste management|tray1|Liners Bags:||
 |5.|process completion alert|LED lights|speaker|buzzers|
