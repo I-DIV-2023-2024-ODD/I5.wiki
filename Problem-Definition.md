@@ -13,7 +13,8 @@ Semi-automatic card sheet cutting machine.
 |8| what is your total budget for the machine?|it can go upto 5,000 but not more then that|constraint|
 |9|And any other features do u want to us to add?|machine should have a sensor,so it should stop when it senses the hand|function|
 |10|what time do you expect the machine should work continuously?|it should work atleast 5-6 hour continuously|constraint|
-##1.2 Clients Objectives:
+
+## 1.2 Clients Objectives:
 |Sl.No|Objective|
 |----|----|
 |1|Machine should be semi-automatic.|
