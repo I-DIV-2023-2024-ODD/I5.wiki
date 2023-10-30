@@ -44,7 +44,7 @@ The weight of machine must be less then 2kg,size of the machine should be 1.5 cu
 ## 1.5 Establish Functions:
 |Sl.No|Functions|
 |----|-----|
-|1| machine must alert  after cutting  4 papers completely.|
+|1| machine must cut different shapes.|
 |2|machine should have a sensor,so it should stop when it senses the hand|
 ### Problem Definition Version 1.3:
 Design a semi-automatic card sheet cutting machine which is  portable,is user friendly and also runs on electricity.
