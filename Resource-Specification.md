@@ -7,5 +7,14 @@
 ***
   we know,
   Force(F)=μ x m.
-  F=0.8 X 3=2.4 N/m.
+***
+F=0.8 X 3=2.4 N/m.
 
+***
+
+Torque =force x radius.
+***
+T=2.4N/m x 3cm.
+***
+T=21.6kg/cm.
+***
