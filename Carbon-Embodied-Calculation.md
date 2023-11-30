@@ -10,5 +10,5 @@
 2. Total usage in day = 13w x 6hours=78wh=0.078kwh.
 3. Yearly usage=0.078kwh x 365days=28.47kwh.
 4. yearly money spent=28.47kwh x Rs8=RS227.
-5. Carbon emission calculation=28.47 x 0.85kgco=24.19 kgco.
+5. Carbon emission calculation=28.47 x 0.85kgco=24.19 kg of co.
 
