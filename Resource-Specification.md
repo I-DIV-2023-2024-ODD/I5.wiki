@@ -25,5 +25,5 @@ motor used should be =
 POWER ADAPTION CALCULATIONS
 |COMPONENT|Quantity|current|total current|
 |---------|--------|-------|-------------|
-|arduion  |1       |400MA   |400MA*1.2=0.4A|
-|          |1      |300MA   |300MA*1*1.2=0.36|
+|arduion  |1       |400MA   |400MA x 1.2=0.4A|
+|          |1      |300MA   |300MA x 1x1.2=0.36|
