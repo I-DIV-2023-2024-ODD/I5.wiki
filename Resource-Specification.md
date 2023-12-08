@@ -26,4 +26,18 @@ POWER ADAPTION CALCULATIONS
 |COMPONENT|Quantity|current|total current|
 |---------|--------|-------|-------------|
 |arduion  |1       |400MA   |400MA x 1.2=0.4A|
-|          |1      |300MA   |300MA x 1x1.2=0.36|
+|    DC Motor|      |1      |300MA   |300MA x 1x1.2=0.36|
+
+        Total current=0.4+0.72
+                     =1.12A
+
+  Total current=1.12A
+
+          power=VXI
+               =12VX1.12A
+               =13.44W
+      
+      WE use 12v,2A 2 adapters.
+
+    POWER=13.44W
+      
