@@ -6,11 +6,15 @@
 * The radius(r)=c2m
 ***
   we know,
-  Force(F)=μ x m.
-F=0.8 X 2=1.6N/m.
-Torque =force x radius.
-T=1.6N/m x 2cm.
-T=3.2kg/cm.
+  Force(F)=μ x m
+
+ F=0.8 X 2=1.6N/m
+
+ Torque =force x radius
+
+ T=1.6N/m x 2cm
+
+ T=3.2kg/cm.
 * By multiply the safety factor value =1.5;
 total T=3.2X 1.5=4.8
 
