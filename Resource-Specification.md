@@ -17,7 +17,7 @@ total T=3.2X 1.5=4.8
 ## T=4.8kg/cm
 
 
-
++
 motor used should be =
 
 ***
@@ -25,4 +25,5 @@ motor used should be =
 POWER ADAPTION CALCULATIONS
 |COMPONENT|Quantity|current|total current|
 |---------|--------|-------|-------------|
-|arduion|
+|arduion  |1       |400MA   |400MA*1.2=0.4A|
+|          |1      |300MA   |300MA*1*1.2=0.36|
