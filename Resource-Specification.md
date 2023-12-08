@@ -18,3 +18,11 @@ total T=3.2X 1.5=4.8
 
 
 
+motor used should be =
+
+***
+
+POWER ADAPTION CALCULATIONS
+|COMPONENT|Quantity|current|total current|
+|---------|--------|-------|-------------|
+|arduion|
