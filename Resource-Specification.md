@@ -22,7 +22,7 @@ total T=3.2X 1.5=4.8
 
 
 +
-motor used should be =
+motor used should be =60rpm
 
 ***
 
@@ -30,7 +30,7 @@ POWER ADAPTION CALCULATIONS
 |COMPONENT|Quantity|current|total current|
 |---------|--------|-------|-------------|
 |arduion  |1       |400MA   |400MA x 1.2=0.4A|
-|    DC Motor|      |1      |300MA   |300MA x 1x1.2=0.36|
+|    DC Motor|   2   |1      |300MA   |300MA x 1x1.2=0.36|
 
         Total current=0.4+0.72
                      =1.12A
