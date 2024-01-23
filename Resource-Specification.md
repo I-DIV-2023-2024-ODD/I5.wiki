@@ -1,47 +1,67 @@
 # Actuator Selection
 
 ## calculation of torque
-* Total mass of components used in machine(m)=2kg.
-* The co-efficient friction between a acrylic sheet and paper(μ)=0.8.
-* The radius(r)=c2m
-***
-  we know,
-  Force(F)=μ x m
+# Motor Selection
+Mass of dc motor=2*(0.3) kg
 
- F=0.8 X 2=1.6N/m
+Radius(r)=2.5 cm
 
- Torque =force x radius
+Density of rubber=1.34 g/cm^3
 
- T=1.6N/m x 2cm
+Density of acrylic sheet= 1.15 g/cm^3
 
- T=3.2kg/cm.
-* By multiply the safety factor value =1.5;
-total T=3.2X 1.5=4.8
+## Volume calculation
+Volume of roller
+V=π×r^2×h
 
-## T=4.8kg/cm
+=3.14×2.5×2.5×25
 
+=490.6 cm^3
 
-+
-motor used should be =60rpm
+Volume of Blade
+V=l×b×h =6×0.5×0.1 =0.3 cm^3
 
-***
+Volume of pulley
+V=Πr^2+Πr^2 =3.14(3^2)+3.14(1.5^2) =35.32 cm^3
+## Mass Calculation
+Mass of pulley
+Mass(m)=Density×Volume =0.92×35.32 =0.0324 kg
 
-POWER ADAPTION CALCULATIONS
-|COMPONENT|Quantity|current|total current|
-|---------|--------|-------|-------------|
-|arduion  |1       |400MA   |400MA x 1.2=0.4A|
-|    DC Motor|   2   |1      |300MA   |300MA x 1x1.2=0.36|
+Mass of roller
+Mass(m)=Density×Volume
 
-        Total current=0.4+0.72
-                     =1.12A
+   =2.7×490.6
 
-  Total current=1.12A
+   =1.32 kg
+Mass of blade
+m=Density×Volume =7.8×0.3 =0.00234 kg
 
-          power=VXI
-               =12VX1.12A
-               =13.44W
-      
-      WE use 12v,2A 2 adapters.
+Total Mass of DC carrying load
+mass of roller + mass of pulley =1.323+0.0324 =1.355 kg
 
-    POWER=13.44W
-      
+Force Calculation(DC)
+F=µ×m =1.27(1.35)= 2*(1.71)N
+
+Torque(DC)
+T=Fr
+
+=(3.42)(0.70)(1.5)
+
+=3.60
+
+Therefore motor selected to be is of 60 rpm.
+## Adapter Selection
+Power Calculation
+## Power adaption selection 
+
+|Component|Quantity|Current|Total Current|
+|---------|--------|-------|-------------------|
+|Arduino Mega 2560|1|400 mA|400 * 1.2 = 480 mA = 0.48 A|
+|DC MOTOR|2|500 mA|500 mA * 2 *1.2=1.2 A|
+
+Total current = 0.48 + 1.2 =1.68 A
+
+Power = 12 * 1.68=20.16 W
+
+## So the total power consumption is 20.16 W 
+### one adaptor of 12 V,2 A will be required
