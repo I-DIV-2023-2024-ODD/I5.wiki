@@ -29,6 +29,7 @@ List of functions:
 
 ## 2.6 Concept Generation
 ### 2.6.1 Concept 1
+![1](https://github.com/I-DIV-2023-2024-ODD/I5/assets/145984012/bc60dc13-9064-435d-99df-3c7a4bdbbc6f)
 
 
 ### 2.6.2 Concept 2
