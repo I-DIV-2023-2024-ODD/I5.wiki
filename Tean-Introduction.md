@@ -7,6 +7,6 @@ Mentor: Prof. B G Koujalgi
 |Name|Roll no.|
 |----|----|
 |Sujal Revankar|927|
-|||
-|||
-|||
+|srushti bandi|908|
+|Muttukumar biradar|949|
+|sharada bidari|945|
