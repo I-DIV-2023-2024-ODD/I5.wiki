@@ -25,7 +25,7 @@ List of functions:
 1)Loading Unit
 2)Automation Unit
 3)storing unit
-4)sensing unit
+
 
 ## 2.6 Concept Generation
 ### 2.6.1 Concept 1
