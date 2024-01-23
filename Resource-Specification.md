@@ -2,7 +2,7 @@
 
 ## calculation of torque
 * Total mass of components used in machine(m)=2kg.
-* The co-efficient friction between a wood and paper(μ)=0.8.
+* The co-efficient friction between a acrylic sheet and paper(μ)=0.8.
 * The radius(r)=c2m
 ***
   we know,
